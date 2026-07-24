@@ -3,11 +3,13 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](README.md)
 [![tr](https://img.shields.io/badge/lang-tr-blue.svg)](README_TR.md)
 
+<p align="center">
+  <img src="demo.gif" alt="CTI Domain Perception Test Demo" width="600"/>
+</p>
+
 ___
 
-**CTI Domain Perception Test** is a command-line interface (CLI) simulator designed to test and measure how easily potential phishing or lookalike domains (typosquatting, homographs, etc.) obtained from tools like [dnstwister](https://dnstwister.report) can be distinguished by the human eye.
-
-This tool is used in security awareness training, user perception analysis, and security research to measure the cognitive impact of deceptive domains on users.
+**CTI Domain Perception Test** is a command-line interface (CLI) tool designed to measure and identify which lookalike domains (typosquatting, homographs, etc.) obtained from tools like [dnstwister](https://dnstwister.report) are actually most similar and visually deceptive. Rather than testing how easily the human eye is deceived, the goal is to determine which domain variations present the highest visual similarity.
 
 ---
 

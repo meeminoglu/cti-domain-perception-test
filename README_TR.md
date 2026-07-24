@@ -3,11 +3,13 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](README.md)
 [![tr](https://img.shields.io/badge/lang-tr-blue.svg)](README_TR.md)
 
+<p align="center">
+  <img src="demo.gif" alt="CTI Domain Perception Test Demo" width="600"/>
+</p>
+
 ___
 
-**CTI Domain Perception Test**, [dnstwister](https://dnstwister.report) gibi araçlardan elde edilen potansiyel oltalama (phishing) / taklit alan adlarının (typosquatting, homograph vb.) insan gözü tarafından ne kadar kolay ayırt edilebildiğini test etmek ve ölçmek için geliştirilmiş bir komut satırı (CLI) simülatörüdür.
-
-Bu araç; güvenlik farkındalık testleri, kullanıcı algı analizi ve güvenlik araştırmalarında taklit alan adlarının insan üzerindeki etkisini ölçmek amacıyla kullanılır.
+**CTI Domain Perception Test**, [dnstwister](https://dnstwister.report) gibi araçlardan elde edilen taklit alan adlarından hangilerinin gerçek anlamda birbirine çok benzer ve aldatıcı olduğunu ölçmek için geliştirilmiş bir komut satırı (CLI) aracıdır. Programın amacı insan gözünün ne kadar kolay aldatıldığını ölçmek değil, hangi lookalike domainlerin gerçekten yüksek görsel benzerliğe sahip olduğunu tespit etmektir.
 
 ---
 
