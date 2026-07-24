@@ -11,6 +11,9 @@ This tool is used in security awareness training, user perception analysis, and 
 
 ---
 
+<img width="674" height="368" alt="screenrecording-2026-07-24_15-56-00_1(1)" src="https://github.com/user-attachments/assets/bcc3e7df-bb22-4aa6-bbe6-144bd7813159" />
+
+
 ## Features
 
 - **Rapid Exposure Simulation:** Displays domains on screen for a specified duration (default: `0.4s`) to simulate real-world scenarios like quick scanning.
