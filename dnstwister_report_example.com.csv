@@ -1,0 +1,6 @@
+Domain (Unicode), Domain (IDNA), Domain (hex), Resolved IP, MX registered
+examplle.com,examplle.com,6578616d706c6c652e636f6d,104.21.25.153,FALSE
+exaᴍple.com,xn--exaple-505b.com,786e2d2d657861706c652d353035622e636f6d,,FALSE
+exɑmple.com,xn--exmple-cxc.com,786e2d2d65786d706c652d6378632e636f6d,,FALSE
+ȩxample.com,xn--xample-9oc.com,786e2d2d78616d706c652d396f632e636f6d,,FALSE
+ḛxample.com,xn--xample-2k7b.com,786e2d2d78616d706c652d326b37622e636f6d,,FALSE
